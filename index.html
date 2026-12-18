@@ -1,0 +1,714 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="description" content="InsurEdge, Vadodara. Need based insurance and investment advisory by Deepak Oberai. Health, life, motor, travel, corporate and cyber insurance. Book a free 30 minute Insurance Audit.">
+<link rel="icon" href="data:,">
+<title>InsurEdge — Trust. Protect. Prosper. | Insurance Advisory, Vadodara</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Libre+Franklin:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0e2a3a; --navy2:#12364b; --paper:#f5efe3; --paper2:#efe6d4; --ink:#1a2b36;
+  --muted:#5c6b72; --brass:#a87f34; --brass2:#c49a4a; --line:#d8cbb2; --line2:#c9b992;
+  --white:#fffdf7; --green:#1f7a4d; --red:#b03a2e; --wa:#075e54; --wa-bg:#e7dfd3; --wa-bubble:#dcf8c6;
+}
+*{box-sizing:border-box;border-radius:0!important}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Libre Franklin",system-ui,sans-serif;font-size:16px;line-height:1.6;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+h1,h2,h3,.serif{font-family:"Newsreader",Georgia,serif;font-weight:500;line-height:1.08;margin:0}
+a{color:inherit}
+button{font:inherit;cursor:pointer;min-height:44px}
+input,select{font:inherit;min-height:44px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.demo-bar{background:var(--brass);color:#fff;font-size:12.5px;letter-spacing:.04em;text-align:center;padding:7px 16px;font-weight:600}
+header{position:sticky;top:0;z-index:50;background:rgba(245,239,227,.96);border-bottom:1px solid var(--line2);backdrop-filter:blur(6px)}
+.header-in{display:flex;align-items:center;gap:22px;padding-top:14px;padding-bottom:14px;justify-content:space-between}
+.logo{font-family:"Newsreader",serif;font-size:27px;font-weight:600;letter-spacing:.01em;text-decoration:none;color:var(--navy);white-space:nowrap}
+.logo span{color:var(--brass)}
+.logo small{display:block;font-family:"Libre Franklin",sans-serif;font-size:9.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-top:1px}
+nav.main{margin-left:auto;display:flex;gap:20px;align-items:center;flex:none}
+nav.main a{text-decoration:none;font-size:14px;font-weight:500;color:var(--ink);padding:10px 2px;border-bottom:2px solid transparent}
+nav.main a:hover{border-color:var(--brass);color:var(--navy)}
+nav.main a.btn{padding:12px 20px;color:#fff}
+nav.main a.btn:hover{color:#fff}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--navy);color:#fff;border:1px solid var(--navy);padding:12px 22px;font-size:14.5px;font-weight:600;text-decoration:none;transition:background .2s,color .2s}
+.btn:hover{background:var(--brass);border-color:var(--brass)}
+.btn.brass{background:var(--brass);border-color:var(--brass)}
+.btn.brass:hover{background:var(--navy);border-color:var(--navy)}
+.btn.ghost{background:transparent;color:var(--navy)}
+.btn.ghost:hover{background:var(--navy);color:#fff}
+.btn.wa{background:var(--green);border-color:var(--green)}
+.btn.wa:hover{background:#16603c}
+.hero{padding:64px 0 0;border-bottom:1px solid var(--line2)}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:start}
+.kicker{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--brass);font-weight:700;margin:0 0 18px}
+.hero h1{font-size:clamp(46px,7vw,84px);color:var(--navy)}
+.hero h1 em{font-style:italic;color:var(--brass)}
+.hero .lede{font-size:18.5px;color:#3d4f59;max-width:560px;margin:24px 0 30px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.hero-note{font-size:13.5px;color:var(--muted);margin-top:14px}
+.founder{background:var(--navy);color:#e9e2d2;padding:34px 32px;position:relative}
+.founder::before{content:"";position:absolute;inset:10px;border:1px solid rgba(196,154,74,.45);pointer-events:none}
+.founder .f-label{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--brass2);font-weight:700}
+.founder h2{font-size:36px;color:#fff;margin:10px 0 4px}
+.founder .f-role{font-size:14px;color:#b9c6cc;margin:0 0 20px}
+.founder ul{list-style:none;margin:0;padding:0}
+.founder li{padding:11px 0;border-top:1px solid rgba(255,255,255,.14);font-size:14.5px;display:flex;gap:12px}
+.founder li b{color:var(--brass2);font-weight:600;min-width:86px}
+.founder .f-quote{font-family:"Newsreader",serif;font-style:italic;font-size:18px;color:#fff;margin:20px 0 0;line-height:1.4}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line2);margin-top:56px}
+.stat{padding:24px 20px 28px;border-left:1px solid var(--line2)}
+.stat:first-child{border-left:none;padding-left:0}
+.stat .num{font-family:"Newsreader",serif;font-size:38px;color:var(--navy);line-height:1}
+.stat .num span{color:var(--brass)}
+.stat .lbl{font-size:13px;color:var(--muted);margin-top:6px}
+.strip{background:var(--navy);color:#d9d2bf;overflow:hidden;padding:13px 0;font-size:13px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;white-space:nowrap}
+.strip-inner{display:inline-block;animation:scroll 36s linear infinite}
+.strip span{margin:0 26px}
+.strip i{color:var(--brass2);font-style:normal}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.strip-inner{animation:none}html{scroll-behavior:auto}}
+section{padding:76px 0;scroll-margin-top:84px}
+.panel{scroll-margin-top:96px}
+.sec-head{display:flex;align-items:baseline;gap:22px;border-bottom:2px solid var(--navy);padding-bottom:18px;margin-bottom:40px;flex-wrap:wrap}
+.sec-num{font-family:"Newsreader",serif;font-size:20px;color:var(--brass);font-style:italic}
+.sec-head h2{font-size:clamp(32px,4.4vw,48px);color:var(--navy)}
+.sec-head p{margin:0 0 0 auto;max-width:400px;color:var(--muted);font-size:15px}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line2);border:1px solid var(--line2)}
+.svc{background:var(--white);padding:30px 28px;display:flex;flex-direction:column;transition:background .2s}
+.svc:hover{background:var(--paper2)}
+.svc .s-num{font-family:"Newsreader",serif;font-style:italic;color:var(--brass);font-size:16px}
+.svc h3{font-size:25px;color:var(--navy);margin:10px 0 10px}
+.svc p{font-size:14.5px;color:#47585f;margin:0 0 16px;flex:1}
+.svc ul{list-style:none;margin:0 0 22px;padding:0;font-size:13.5px;color:var(--muted)}
+.svc li{padding:5px 0;border-top:1px solid var(--line)}
+.svc li::before{content:"— ";color:var(--brass)}
+.enquire{align-self:flex-start;background:none;border:none;border-bottom:2px solid var(--brass);color:var(--navy);font-weight:700;font-size:14px;padding:8px 0;min-height:40px}
+.enquire:hover{color:var(--brass)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.panel{background:var(--white);border:1px solid var(--line2);padding:32px}
+.panel h3{font-size:27px;color:var(--navy);margin-bottom:8px}
+.panel .sub{color:var(--muted);font-size:14.5px;margin:0 0 24px}
+.field{margin-bottom:20px}
+.field label{display:block;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--navy);margin-bottom:8px}
+.field label output{float:right;color:var(--brass);font-size:14px;letter-spacing:0;text-transform:none}
+input[type=range]{width:100%;accent-color:var(--brass);height:36px}
+select,input[type=text],input[type=tel]{width:100%;padding:11px 12px;border:1px solid var(--line2);background:var(--paper);color:var(--ink)}
+select:focus,input:focus{outline:2px solid var(--brass);outline-offset:1px}
+.est-out{background:var(--navy);color:#e9e2d2;padding:28px;margin-top:8px}
+.est-out .row{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-top:1px solid rgba(255,255,255,.15);align-items:baseline}
+.est-out .row:first-child{border-top:none;padding-top:0}
+.est-out .k{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#b9c6cc}
+.est-out .v{font-family:"Newsreader",serif;font-size:27px;color:#fff;text-align:right}
+.est-out .v small{display:block;font-family:"Libre Franklin",sans-serif;font-size:12px;color:var(--brass2)}
+.fine{font-size:12.5px;color:var(--muted);margin-top:14px}
+.est-out .fine{color:#9fb2ba}
+.why-list{list-style:none;margin:0;padding:0;counter-reset:why}
+.why-list li{padding:20px 0 20px 56px;border-bottom:1px solid var(--line);position:relative;font-size:15.5px;color:#3d4f59}
+.why-list li::before{counter-increment:why;content:counter(why,decimal-leading-zero);position:absolute;left:0;top:18px;font-family:"Newsreader",serif;font-style:italic;font-size:20px;color:var(--brass)}
+.why-list b{color:var(--navy);display:block;font-size:16.5px;margin-bottom:2px}
+/* booking */
+.book-wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:start}
+.book-aside h3{font-size:30px;color:var(--navy);margin-bottom:12px}
+.book-aside p{color:#47585f;font-size:15.5px}
+.audit-includes{list-style:none;margin:22px 0;padding:0}
+.audit-includes li{padding:11px 0;border-top:1px solid var(--line2);font-size:14.5px}
+.audit-includes li::before{content:"✓ ";color:var(--brass);font-weight:700}
+.step{margin-bottom:26px}
+.step-title{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--navy);margin:0 0 12px}
+.step-title span{color:var(--brass);font-family:"Newsreader",serif;font-style:italic;text-transform:none;letter-spacing:0;font-size:16px;margin-right:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--paper);border:1px solid var(--line2);padding:10px 16px;font-size:14px;font-weight:500;color:var(--ink);min-height:44px}
+.chip:hover{border-color:var(--brass)}
+.chip.sel{background:var(--navy);color:#fff;border-color:var(--navy)}
+.dates{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.date-btn{background:var(--paper);border:1px solid var(--line2);padding:9px 2px;text-align:center;font-size:12px;color:var(--muted);min-height:56px;line-height:1.3}
+.date-btn b{display:block;font-size:17px;color:var(--navy);font-family:"Newsreader",serif}
+.date-btn.sel{background:var(--navy);color:#cfd9de;border-color:var(--navy)}
+.date-btn.sel b{color:#fff}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.slot{background:var(--paper);border:1px solid var(--line2);padding:10px 4px;font-size:13.5px;min-height:44px}
+.slot.sel{background:var(--brass);color:#fff;border-color:var(--brass);font-weight:700}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.err{color:var(--red);font-size:13px;margin:6px 0 0;display:none;font-weight:500}
+.err.show{display:block}
+.confirm{display:none;text-align:left}
+.confirm.show{display:block}
+.confirm .tick{width:52px;height:52px;border:2px solid var(--green);color:var(--green);display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:16px}
+.confirm h3{font-size:28px;color:var(--navy)}
+.summary{border:1px solid var(--line2);margin:20px 0}
+.summary div{display:flex;justify-content:space-between;gap:16px;padding:12px 16px;border-top:1px solid var(--line);font-size:14.5px}
+.summary div:first-child{border-top:none}
+.summary span{color:var(--muted)}
+.summary b{color:var(--navy);text-align:right}
+.confirm-actions{display:flex;gap:12px;flex-wrap:wrap}
+/* assistant */
+.assist-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.phone{border:1px solid var(--line2);background:var(--wa-bg);max-width:520px}
+.phone-head{background:var(--wa);color:#fff;padding:14px 18px;display:flex;gap:12px;align-items:center}
+.avatar{width:40px;height:40px;background:var(--brass);color:#fff;display:flex;align-items:center;justify-content:center;font-family:"Newsreader",serif;font-size:19px;font-weight:600;flex:none}
+.phone-head b{display:block;font-size:15.5px;line-height:1.2}
+.phone-head small{color:#bfe3da;font-size:12.5px}
+.chat{padding:18px 16px;min-height:300px;max-height:420px;overflow-y:auto;display:flex;flex-direction:column;gap:10px}
+.msg{max-width:84%;padding:10px 13px;font-size:14.5px;line-height:1.5;box-shadow:0 1px 1px rgba(0,0,0,.12);white-space:pre-line}
+.msg.bot{background:#fff;align-self:flex-start}
+.msg.user{background:var(--wa-bubble);align-self:flex-end}
+.msg a{color:var(--wa);font-weight:600}
+.qchips{display:flex;flex-wrap:wrap;gap:8px;padding:0 16px 14px}
+.qchip{background:#fff;border:1px solid var(--line2);font-size:13px;padding:9px 13px;min-height:40px;color:var(--navy);font-weight:500}
+.qchip:hover{border-color:var(--wa);color:var(--wa)}
+.chat-form{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line2);background:var(--paper)}
+.chat-form input{flex:1;background:#fff}
+.chat-form button{background:var(--wa);color:#fff;border:none;padding:0 20px;font-weight:700;min-height:44px}
+/* faq */
+.faq{border-top:1px solid var(--line2)}
+.faq-item{border-bottom:1px solid var(--line2)}
+.faq-q{width:100%;background:none;border:none;text-align:left;padding:20px 44px 20px 0;font-family:"Newsreader",serif;font-size:20px;color:var(--navy);position:relative;min-height:56px}
+.faq-q::after{content:"+";position:absolute;right:6px;top:50%;transform:translateY(-50%);font-size:26px;color:var(--brass)}
+.faq-item.open .faq-q::after{content:"–"}
+.faq-a{display:none;padding:0 40px 22px 0;color:#47585f;font-size:15px;max-width:780px}
+.faq-item.open .faq-a{display:block}
+/* contact */
+.contact{background:var(--navy);color:#dfe6e9}
+.contact .sec-head{border-color:var(--brass2)}
+.contact .sec-head h2{color:#fff}
+.contact .sec-head p{color:#a9bcc4}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.contact h3{font-size:13px;font-family:"Libre Franklin",sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--brass2);font-weight:700;margin-bottom:14px}
+.contact p,.contact li{font-size:15.5px}
+.contact ul{list-style:none;margin:0;padding:0}
+.contact li{padding:5px 0}
+.contact a{color:#fff;text-decoration:none;border-bottom:1px solid var(--brass2)}
+.areas{margin-top:48px;border-top:1px solid rgba(255,255,255,.16);padding-top:28px;font-size:15px;color:#c3d0d6;max-width:860px}
+footer{background:#0a1f2c;color:#8fa5ae;padding:34px 0;font-size:13.5px}
+.foot-in{display:flex;gap:24px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.reveal{opacity:1;transform:none}
+.reveal.in{animation:rise .6s ease both}
+@keyframes rise{from{transform:translateY(14px)}to{transform:none}}
+@media(prefers-reduced-motion:reduce){.reveal.in{animation:none}}
+@media(max-width:900px){
+  nav.main a{display:none}
+  .hero-grid,.split,.book-wrap,.assist-grid{grid-template-columns:1fr;gap:36px}
+  .services{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .stat{padding-left:20px}.stat:nth-child(odd){border-left:none;padding-left:0}
+  .contact-grid{grid-template-columns:1fr}
+  section{padding:54px 0}
+}
+@media(max-width:560px){
+  .services{grid-template-columns:1fr}
+  .dates{grid-template-columns:repeat(4,1fr)}
+  .slots{grid-template-columns:repeat(3,1fr)}
+  .two{grid-template-columns:1fr}
+  .panel{padding:24px 20px}
+  .hero{padding-top:40px}
+  .header-in{gap:14px}
+  .btn.head-btn{padding:10px 14px;font-size:13.5px}
+}
+</style>
+</head>
+<body>
+<div class="demo-bar">Demo concept prepared for InsurEdge — preview only. Nothing on this page is sent or stored.</div>
+
+<header>
+  <div class="wrap header-in">
+    <a class="logo" href="#top">Insur<span>Edge</span><small>Vadodara · Est. 2025</small></a>
+    <nav class="main" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#estimator">Cover Estimator</a>
+      <a href="#assistant">Assistant</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <a class="btn brass head-btn" href="#book">Book Free Audit</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="kicker">Insurance &amp; Investment Advisory · Vadodara</p>
+          <h1>Trust. Protect.<br><em>Prosper.</em></h1>
+          <p class="lede">Need based advice, not one size fits all. The right protection and the right coverage at a competitive premium — for your family, your vehicle and your business, guided by two decades inside India's general insurance industry.</p>
+          <div class="hero-ctas">
+            <a class="btn brass" href="#book">Book a free 30 minute Insurance Audit</a>
+            <a class="btn ghost" href="#estimator">Estimate my cover</a>
+          </div>
+          <p class="hero-note">Right advice. Clear communication. Strong claim support.</p>
+        </div>
+        <aside class="founder" aria-label="About the founder">
+          <p class="f-label">Founder</p>
+          <h2>Deepak Oberai</h2>
+          <p class="f-role">Founder, InsurEdge · Founded 1 May 2025</p>
+          <ul>
+            <li><b>20+ years</b><span>in general insurance</span></li>
+            <li><b>ICICI Lombard</b><span>key positions held</span></li>
+            <li><b>HDFC ERGO</b><span>key positions held</span></li>
+            <li><b>SBI General</b><span>Assistant Vice President, most recently</span></li>
+          </ul>
+          <p class="f-quote">Expertise across insurance products, claims management, customer service, business development and team leadership.</p>
+        </aside>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="num">20<span>+</span></div><div class="lbl">Years in general insurance</div></div>
+        <div class="stat"><div class="num">5.0<span>★</span></div><div class="lbl">Rating from about 138 ratings, as listed on JustDial</div></div>
+        <div class="stat"><div class="num">30<span> min</span></div><div class="lbl">Free Insurance Audit of your existing portfolio</div></div>
+        <div class="stat"><div class="num">6</div><div class="lbl">Lines of cover advised under one roof</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="strip" aria-hidden="true"><div class="strip-inner" id="strip"></div></div>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">01</span><h2>What we advise on</h2>
+        <p>Every enquiry starts with your need, not a product. Pick a line of cover and we will take it from there.</p>
+      </div>
+      <div class="services" id="serviceGrid"></div>
+    </div>
+  </section>
+
+  <!-- ESTIMATOR -->
+  <section id="estimator" style="background:var(--paper2);border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">02</span><h2>How much cover is enough?</h2>
+        <p>A two minute sense check before we talk. Illustrative guidance only — never a premium quote.</p>
+      </div>
+      <div class="split">
+        <div class="panel reveal">
+          <h3>Cover needs estimator</h3>
+          <p class="sub">Move the controls and the suggested range updates as you go.</p>
+          <div class="field">
+            <label for="famSize">Family members to cover <output id="famOut">4</output></label>
+            <input type="range" id="famSize" min="1" max="8" step="1" value="4">
+          </div>
+          <div class="field">
+            <label for="ageBand">Age of eldest member</label>
+            <select id="ageBand">
+              <option value="1">Under 35</option>
+              <option value="1.25" selected>35 to 45</option>
+              <option value="1.6">46 to 60</option>
+              <option value="2.1">Above 60 (senior citizen)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="incomeBand">Annual family income</label>
+            <select id="incomeBand">
+              <option value="500000">Up to ₹5 lakh</option>
+              <option value="1000000" selected>₹5 to ₹10 lakh</option>
+              <option value="2000000">₹10 to ₹25 lakh</option>
+              <option value="4000000">₹25 to ₹50 lakh</option>
+              <option value="7500000">Above ₹50 lakh</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="existing">Existing life cover <output id="existOut">₹0</output></label>
+            <input type="range" id="existing" min="0" max="200" step="5" value="0">
+          </div>
+          <div class="est-out" aria-live="polite">
+            <div class="row"><span class="k">Suggested health cover</span><span class="v" id="healthOut">—<small>family floater basis</small></span></div>
+            <div class="row"><span class="k">Suggested life cover</span><span class="v" id="lifeOut">—<small>over and above existing cover</small></span></div>
+            <p class="fine">Illustrative guidance based on common thumb rules (health cover scaled to family size and age; life cover at roughly 12 to 15 times annual income). Your actual need depends on loans, dependants, medical history and existing policies — that is exactly what the free Insurance Audit works out.</p>
+          </div>
+        </div>
+        <div class="reveal">
+          <ol class="why-list">
+            <li><b>Continuity matters, especially for seniors</b>Health cover for senior citizens is as much about uninterrupted renewal and claim support as it is about the sum insured.</li>
+            <li><b>Portability is a right, use it well</b>If your current health policy no longer fits, porting can carry your waiting period credit to a better plan. Timing and paperwork decide whether it works.</li>
+            <li><b>Businesses carry risks owners overlook</b>Cyber incidents, liability and business interruption now sit beside fire and theft. An audit surfaces the gaps before a claim does.</li>
+            <li><b>Claim support is where advice proves itself</b>Twenty years across ICICI Lombard, HDFC ERGO and SBI General means knowing how claims are actually assessed — and preparing your cover accordingly.</li>
+          </ol>
+          <p style="margin-top:26px"><a class="btn" href="#book">Discuss my numbers in a free audit</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section id="book">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">03</span><h2>Book your Insurance Audit</h2>
+        <p>An independent review of your existing general, health or life portfolio. Thirty minutes, no obligation.</p>
+      </div>
+      <div class="book-wrap">
+        <div class="book-aside reveal">
+          <h3>What the audit covers</h3>
+          <p>Most families and businesses are either over insured in the wrong places or quietly exposed in the right ones. The audit reads your current policies the way an insurer would.</p>
+          <ul class="audit-includes">
+            <li>Gap check across health, life, motor and business cover</li>
+            <li>Senior citizen continuity and renewal risks</li>
+            <li>Portability options if a policy no longer fits</li>
+            <li>Cyber and business continuity exposure for owners</li>
+            <li>Clear next steps, in writing, with no pressure to buy</li>
+          </ul>
+          <p class="fine">Office hours: Monday to Saturday, 10 AM to 7 PM. Sunday, 11 AM to 7 PM.</p>
+        </div>
+        <div class="panel reveal" id="bookingPanel">
+          <form id="bookForm" novalidate>
+            <div class="step">
+              <p class="step-title"><span>Step one</span>What would you like reviewed?</p>
+              <div class="chips" id="svcChips" role="group" aria-label="Choose a service"></div>
+              <p class="err" id="errSvc">Please choose a service.</p>
+            </div>
+            <div class="step">
+              <p class="step-title"><span>Step two</span>Pick a day</p>
+              <div class="dates" id="dateGrid" role="group" aria-label="Choose a date"></div>
+              <p class="err" id="errDate">Please pick a day.</p>
+            </div>
+            <div class="step">
+              <p class="step-title"><span>Step three</span>Pick a time</p>
+              <div class="slots" id="slotGrid" role="group" aria-label="Choose a time slot"></div>
+              <p class="fine" id="slotHint">Choose a day first and available times within office hours will appear here.</p>
+              <p class="err" id="errSlot">Please pick a time slot.</p>
+            </div>
+            <div class="step">
+              <p class="step-title"><span>Step four</span>Your details</p>
+              <div class="two">
+                <div class="field" style="margin:0">
+                  <label for="bkName">Full name</label>
+                  <input type="text" id="bkName" placeholder="e.g. Priya Shah" autocomplete="name">
+                  <p class="err" id="errName">Please enter your name.</p>
+                </div>
+                <div class="field" style="margin:0">
+                  <label for="bkPhone">Mobile number</label>
+                  <input type="tel" id="bkPhone" placeholder="10 digit mobile" autocomplete="tel" inputmode="numeric">
+                  <p class="err" id="errPhone">Please enter a valid 10 digit mobile number.</p>
+                </div>
+              </div>
+            </div>
+            <button type="submit" class="btn brass" style="width:100%">Confirm my free audit</button>
+            <p class="fine">Demo preview: confirming here does not send or store anything. The confirmation screen lets you hand the details to InsurEdge on WhatsApp instead.</p>
+          </form>
+          <div class="confirm" id="confirmBox" aria-live="polite">
+            <div class="tick" aria-hidden="true">✓</div>
+            <h3>Your audit request is ready</h3>
+            <p style="color:var(--muted);margin:8px 0 0">Here is the summary. Send it to InsurEdge on WhatsApp to lock the slot, or simply call <a href="tel:+918866364536">+91 88663 64536</a>.</p>
+            <div class="summary" id="summaryBox"></div>
+            <div class="confirm-actions">
+              <a class="btn wa" id="waLink" href="#" target="_blank" rel="noopener">Send on WhatsApp</a>
+              <button class="btn ghost" id="bookAgain" type="button">Book another</button>
+            </div>
+            <p class="fine">Demo preview — nothing was sent or stored by this page. The WhatsApp button opens your own WhatsApp with the message prefilled.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ASSISTANT -->
+  <section id="assistant" style="background:var(--paper2);border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">04</span><h2>Ask before you call</h2>
+        <p>A preview of the WhatsApp assistant InsurEdge customers could message any time, day or night.</p>
+      </div>
+      <div class="assist-grid">
+        <div class="reveal">
+          <ol class="why-list">
+            <li><b>Answers from real InsurEdge information</b>Services, senior citizen health cover, portability, cyber insurance, claim support, hours and address.</li>
+            <li><b>Never invents a premium</b>Price questions are routed to the free Insurance Audit, where a real number can be worked out for your case.</li>
+            <li><b>Hands over to a human cleanly</b>Anything it cannot answer points to the office number and the audit booking above.</li>
+          </ol>
+          <p class="fine" style="margin-top:20px">Demo preview. Try a suggested question, or type your own.</p>
+        </div>
+        <div class="phone reveal" aria-label="WhatsApp assistant preview">
+          <div class="phone-head">
+            <div class="avatar" aria-hidden="true">IE</div>
+            <div><b>InsurEdge Assistant</b><small>Demo preview · typically replies instantly</small></div>
+          </div>
+          <div class="chat" id="chatBox" aria-live="polite"></div>
+          <div class="qchips" id="qChips"></div>
+          <form class="chat-form" id="chatForm">
+            <input type="text" id="chatInput" placeholder="Type your question…" aria-label="Type your question" autocomplete="off">
+            <button type="submit">Send</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">05</span><h2>Questions, answered plainly</h2>
+        <p>The things Vadodara families and business owners ask us most.</p>
+      </div>
+      <div class="faq reveal" id="faqList"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">06</span><h2>Visit or call</h2>
+        <p>Walk ins welcome during office hours. A call first means your policies get read before you arrive.</p>
+      </div>
+      <div class="contact-grid reveal">
+        <div>
+          <h3>Office</h3>
+          <p>Office no. 313–321, Neptune Edge,<br>Neptune Campus, Dr. Sara bhai Marg,<br>Vadiwadi, Vadodara 390023</p>
+          <p class="fine" style="color:#93a9b2">A second address at Fortune Aroma, Bhayli also appears on some listings — please confirm on call which office to visit.</p>
+        </div>
+        <div>
+          <h3>Talk to us</h3>
+          <ul>
+            <li><a href="tel:+918866364536">+91 88663 64536</a></li>
+            <li><a href="tel:+918758757190">+91 87587 57190</a></li>
+            <li><a href="https://wa.me/918866364536" target="_blank" rel="noopener">Message on WhatsApp</a></li>
+            <li><a href="https://insuredge.in/" target="_blank" rel="noopener">insuredge.in</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Office hours</h3>
+          <ul>
+            <li>Monday to Saturday — 10 AM to 7 PM</li>
+            <li>Sunday — 11 AM to 7 PM</li>
+          </ul>
+          <p style="margin-top:16px"><a class="btn brass" href="#book">Book a free audit</a></p>
+        </div>
+      </div>
+      <p class="areas reveal">InsurEdge advises families and businesses across Vadodara, including Vadiwadi, Bhayli, Alkapuri, Gotri and Manjalpur — health insurance and senior citizen cover, life insurance, motor and commercial vehicle insurance, travel insurance, corporate and cyber insurance, and investment solutions, all from one office in the heart of the city.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <span>InsurEdge · Trust. Protect. Prosper. · Vadodara</span>
+    <span>Demo concept prepared for InsurEdge. Figures marked illustrative are guidance only, not quotes. Insurance is subject to insurer terms and underwriting.</span>
+  </div>
+</footer>
+
+<script>
+var SERVICES=[
+ {name:"Health Insurance",desc:"Family floater and individual cover sized to your hospitals, your city and your medical history, with claim support when it matters most.",points:["Senior citizen health cover","Portability from your current insurer","Fresh policies and renewals"]},
+ {name:"Life Insurance",desc:"Protection that replaces income, clears loans and keeps dependants secure, matched to the years your family actually needs it.",points:["Term cover sized to income and loans","Review of existing policies","Need based, not product led"]},
+ {name:"Motor Insurance",desc:"Private cars, two wheelers and commercial vehicles, with renewal reminders so cover never lapses unnoticed.",points:["Commercial vehicle insurance","Own damage and third party","Renewal and claim assistance"]},
+ {name:"Travel Insurance",desc:"Domestic and international trips covered for medical emergencies, delays and baggage, arranged before you leave Vadodara.",points:["International and domestic trips","Medical emergency cover","Trip delay and baggage"]},
+ {name:"Corporate & Business",desc:"Risk cover for owners and leaders: property, liability, employee benefits and the cyber exposure most businesses now carry.",points:["Cyber insurance for businesses","Business continuity risks","Employee and liability cover"]},
+ {name:"Investment Solutions",desc:"Long term planning alongside your protection, so insurance and investments work as one plan rather than competing products.",points:["Goal based planning","Reviewed with your cover","Clear, jargon free advice"]}
+];
+var stripItems=["Health Insurance","Senior Citizen Cover","Life Insurance","Motor & Commercial Vehicle","Travel Insurance","Corporate & Cyber","Investment Solutions","Free 30 Minute Insurance Audit"];
+var stripHTML=stripItems.map(function(s){return "<span>"+s+"</span><i>◆</i>"}).join("");
+document.getElementById("strip").innerHTML=stripHTML+stripHTML;
+
+var grid=document.getElementById("serviceGrid");
+SERVICES.forEach(function(s,i){
+  var d=document.createElement("article");d.className="svc reveal";
+  d.innerHTML="<span class='s-num'>No. "+(i+1)+"</span><h3>"+s.name+"</h3><p>"+s.desc+"</p><ul>"+s.points.map(function(p){return "<li>"+p+"</li>"}).join("")+"</ul>";
+  var b=document.createElement("button");b.className="enquire";b.type="button";b.textContent="Enquire about "+s.name.split(" ")[0].toLowerCase()+" cover →";
+  b.addEventListener("click",function(){selectService(s.name);document.getElementById("book").scrollIntoView({behavior:"smooth"});});
+  d.appendChild(b);grid.appendChild(d);
+});
+
+/* ---------- estimator ---------- */
+function fmtINR(v){
+  if(v>=10000000){var c=v/10000000;return "₹"+(Math.round(c*100)/100).toString().replace(/\.0+$/,"")+" crore";}
+  var l=Math.round(v/100000);return "₹"+l+" lakh";
+}
+function updateEstimator(){
+  var fam=+document.getElementById("famSize").value;
+  var age=+document.getElementById("ageBand").value;
+  var inc=+document.getElementById("incomeBand").value;
+  var existL=+document.getElementById("existing").value;
+  document.getElementById("famOut").textContent=fam;
+  document.getElementById("existOut").textContent=existL===0?"₹0":fmtINR(existL*100000);
+  var healthBase=(5+(fam-1)*3)*100000*age;
+  var hLow=Math.max(500000,Math.round(healthBase/100000)*100000);
+  var hHigh=Math.round(hLow*1.6/100000)*100000;
+  var lifeLow=Math.max(0,inc*12-existL*100000);
+  var lifeHigh=Math.max(0,inc*15-existL*100000);
+  document.getElementById("healthOut").innerHTML=fmtINR(hLow)+" – "+fmtINR(hHigh)+"<small>family floater basis, illustrative</small>";
+  document.getElementById("lifeOut").innerHTML=(lifeHigh===0?"Existing cover looks sufficient":fmtINR(lifeLow)+" – "+fmtINR(lifeHigh))+"<small>over and above existing cover, illustrative</small>";
+}
+["famSize","ageBand","incomeBand","existing"].forEach(function(id){
+  document.getElementById(id).addEventListener("input",updateEstimator);
+  document.getElementById(id).addEventListener("change",updateEstimator);
+});
+updateEstimator();
+
+/* ---------- booking ---------- */
+var booking={service:null,date:null,dateLabel:null,slot:null};
+var svcChips=document.getElementById("svcChips");
+var bookServices=["Insurance Audit (full review)"].concat(SERVICES.map(function(s){return s.name}));
+bookServices.forEach(function(name){
+  var b=document.createElement("button");b.type="button";b.className="chip";b.textContent=name;b.dataset.service=name;
+  b.addEventListener("click",function(){selectService(name);});
+  svcChips.appendChild(b);
+});
+function selectService(name){
+  booking.service=name;
+  Array.prototype.forEach.call(svcChips.children,function(c){c.classList.toggle("sel",c.dataset.service===name);});
+  hideErr("errSvc");
+}
+var dateGrid=document.getElementById("dateGrid");
+var days=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+var months=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+for(var i=1;i<=14;i++){
+  (function(offset){
+    var d=new Date();d.setDate(d.getDate()+offset);
+    var b=document.createElement("button");b.type="button";b.className="date-btn";
+    b.innerHTML=days[d.getDay()]+"<b>"+d.getDate()+"</b>"+months[d.getMonth()];
+    b.setAttribute("aria-label",days[d.getDay()]+" "+d.getDate()+" "+months[d.getMonth()]);
+    b.addEventListener("click",function(){
+      booking.date=d;booking.dateLabel=days[d.getDay()]+", "+d.getDate()+" "+months[d.getMonth()]+" "+d.getFullYear();booking.slot=null;
+      Array.prototype.forEach.call(dateGrid.children,function(c){c.classList.remove("sel")});
+      b.classList.add("sel");hideErr("errDate");renderSlots(d);
+    });
+    dateGrid.appendChild(b);
+  })(i);
+}
+function renderSlots(d){
+  var slotGrid=document.getElementById("slotGrid");slotGrid.innerHTML="";
+  document.getElementById("slotHint").textContent=d.getDay()===0?"Sunday hours: 11 AM to 7 PM.":"Office hours: 10 AM to 7 PM.";
+  var start=d.getDay()===0?11:10;
+  for(var h=start;h<19;h++){
+    [0,30].forEach(function(m){
+      if(h===18&&m===30)return;
+      var label=fmtTime(h,m);
+      var b=document.createElement("button");b.type="button";b.className="slot";b.textContent=label;
+      b.addEventListener("click",function(){
+        booking.slot=label;
+        Array.prototype.forEach.call(slotGrid.children,function(c){c.classList.remove("sel")});
+        b.classList.add("sel");hideErr("errSlot");
+      });
+      slotGrid.appendChild(b);
+    });
+  }
+}
+function fmtTime(h,m){
+  var ap=h>=12?"PM":"AM";var hh=h%12;if(hh===0)hh=12;
+  return hh+":"+(m===0?"00":"30")+" "+ap;
+}
+function showErr(id){document.getElementById(id).classList.add("show");}
+function hideErr(id){document.getElementById(id).classList.remove("show");}
+document.getElementById("bookForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  var ok=true;
+  var name=document.getElementById("bkName").value.trim();
+  var phone=document.getElementById("bkPhone").value.replace(/[\s-]/g,"").replace(/^\+91/,"").replace(/^91(?=\d{10}$)/,"");
+  if(!booking.service){showErr("errSvc");ok=false;}
+  if(!booking.date){showErr("errDate");ok=false;}
+  if(!booking.slot){showErr("errSlot");ok=false;}
+  if(name.length<2){showErr("errName");ok=false;}else hideErr("errName");
+  if(!/^[6-9]\d{9}$/.test(phone)){showErr("errPhone");ok=false;}else hideErr("errPhone");
+  if(!ok){
+    var first=document.querySelector(".err.show");
+    if(first)first.scrollIntoView({behavior:"smooth",block:"center"});
+    return;
+  }
+  var rows=[["Service",booking.service],["Date",booking.dateLabel],["Time",booking.slot+" (30 minutes)"],["Name",name],["Mobile","+91 "+phone]];
+  document.getElementById("summaryBox").innerHTML=rows.map(function(r){return "<div><span>"+r[0]+"</span><b>"+r[1]+"</b></div>"}).join("");
+  var msg="Hello InsurEdge, I would like to book a free 30 minute Insurance Audit.\nService: "+booking.service+"\nDate: "+booking.dateLabel+"\nTime: "+booking.slot+"\nName: "+name+"\nMobile: +91 "+phone;
+  document.getElementById("waLink").href="https://wa.me/918866364536?text="+encodeURIComponent(msg);
+  document.getElementById("bookForm").style.display="none";
+  document.getElementById("confirmBox").classList.add("show");
+  setTimeout(function(){document.getElementById("bookingPanel").scrollIntoView({behavior:"instant",block:"start"});},60);
+});
+document.getElementById("bookAgain").addEventListener("click",function(){
+  document.getElementById("confirmBox").classList.remove("show");
+  document.getElementById("bookForm").style.display="";
+});
+
+/* ---------- assistant ---------- */
+var chatBox=document.getElementById("chatBox");
+function addMsg(text,who){
+  var d=document.createElement("div");d.className="msg "+who;d.innerHTML=text;
+  chatBox.appendChild(d);chatBox.scrollTop=chatBox.scrollHeight;
+}
+var ANSWERS=[
+ {keys:["audit","book","appointment","consult","meeting","visit"],text:"You can book a free 30 minute Insurance Audit — an independent review of your existing general, health or life portfolio. Use the booking section on this page to pick a day and time, or call us on +91 88663 64536. Office hours are Mon to Sat, 10 AM to 7 PM, and Sunday 11 AM to 7 PM."},
+ {keys:["senior","parents","mother","father","elderly","old age","60"],text:"Senior citizen health cover is a speciality here. The key things are continuity of renewal, waiting periods, and strong claim support when a hospitalisation happens. Bring the existing policy to a free audit and we will check whether the cover still fits."},
+ {keys:["portab","port ","switch","change insurer","transfer"],text:"Yes, health insurance portability lets you move to a better plan while carrying credit for waiting periods you have already served. Timing matters — the request usually needs to go in well before renewal. Book a free audit and we will check your dates and paperwork."},
+ {keys:["cyber","hacking","data breach","ransomware"],text:"Cyber insurance covers businesses against data breaches, ransomware and the interruption that follows. If your business takes payments or holds customer data, it is worth reviewing. The audit includes a cyber and business continuity check for owners."},
+ {keys:["claim","hospital","cashless","reimburse","rejected"],text:"Claim support is central to how InsurEdge works — founder Deepak Oberai spent 20+ years inside general insurance, most recently as Assistant Vice President at SBI General Insurance. For an active claim, call +91 88663 64536 and keep your policy number and hospital papers handy."},
+ {keys:["price","premium","cost","how much","quote","rate","charge","fee"],text:"Premiums depend on age, medical history, sum insured and the plan itself, so we never quote a number without seeing your case — a wrong guess helps no one. The 30 minute Insurance Audit is free and gives you a real figure. Shall I point you to the booking section?"},
+ {keys:["hour","timing","open","close","when"],text:"Office hours: Monday to Saturday, 10 AM to 7 PM. Sunday, 11 AM to 7 PM."},
+ {keys:["address","where","location","office","reach","directions"],text:"We are at Office no. 313–321, Neptune Edge, Neptune Campus, Dr. Sara bhai Marg, Vadiwadi, Vadodara 390023. A second address at Fortune Aroma, Bhayli appears on some listings, so please confirm on call which office to visit."},
+ {keys:["health","mediclaim","medical"],text:"We advise on health insurance for individuals and families, including senior citizen cover, fresh policies, renewals and portability from your current insurer. The estimator on this page gives an illustrative cover range, and the free audit works out your exact need."},
+ {keys:["life","term"],text:"Life insurance advice here is need based: income replacement, loans and dependants decide the cover, not a sales target. The estimator above suggests an illustrative range; the free audit confirms it against your existing policies."},
+ {keys:["motor","car","vehicle","bike","two wheeler","commercial vehicle","truck"],text:"We cover private cars, two wheelers and commercial vehicles, with renewal reminders and claim assistance. Share your current policy in a free audit and we will check the cover and premium before renewal."},
+ {keys:["travel","trip","abroad","visa"],text:"Travel insurance for domestic and international trips — medical emergencies, delays and baggage. Arrange it before you leave; call +91 88663 64536 with your travel dates."},
+ {keys:["business","corporate","company","employee","liability"],text:"For businesses we advise on property, liability, employee benefits, cyber insurance and business continuity risks. Owners often discover gaps only at claim time — the free audit is designed to find them earlier."},
+ {keys:["invest","mutual","sip","planning","retirement"],text:"Investment solutions are planned alongside your protection, so cover and long term goals work as one plan. A free audit is the right first conversation."},
+ {keys:["deepak","founder","who","experience","oberai"],text:"InsurEdge was founded on 1 May 2025 by Deepak Oberai, who brings 20+ years in general insurance, including key positions at ICICI Lombard and HDFC ERGO and Assistant Vice President at SBI General Insurance."},
+ {keys:["phone","call","contact","number","whatsapp"],text:"You can reach InsurEdge on +91 88663 64536 or +91 87587 57190, Monday to Saturday 10 AM to 7 PM and Sunday 11 AM to 7 PM."},
+ {keys:["hello","hi","hey","namaste"],text:"Hello, and welcome to InsurEdge. Ask me about health, life, motor, travel, corporate or cyber cover — or about booking a free 30 minute Insurance Audit."}
+];
+function answer(q){
+  var s=" "+q.toLowerCase()+" ";
+  for(var i=0;i<ANSWERS.length;i++){
+    for(var j=0;j<ANSWERS[i].keys.length;j++){
+      if(s.indexOf(ANSWERS[i].keys[j])>-1)return ANSWERS[i].text;
+    }
+  }
+  return "That one deserves a human. Call InsurEdge on +91 88663 64536 (Mon to Sat, 10 AM to 7 PM; Sun 11 AM to 7 PM), or book the free 30 minute Insurance Audit on this page and ask Deepak sir directly. I can also help with health, senior citizen cover, portability, cyber insurance, claims, hours and our address.";
+}
+var SUGGESTED=["Book a free Insurance Audit","Health cover for my parents","Can I port my policy?","Cyber insurance for my business","How much does it cost?","Office hours and address"];
+var qChips=document.getElementById("qChips");
+SUGGESTED.forEach(function(q){
+  var b=document.createElement("button");b.type="button";b.className="qchip";b.textContent=q;
+  b.addEventListener("click",function(){ask(q);});
+  qChips.appendChild(b);
+});
+function ask(q){
+  addMsg(q.replace(/</g,"&lt;"),"user");
+  setTimeout(function(){addMsg(answer(q),"bot");},350);
+}
+document.getElementById("chatForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  var input=document.getElementById("chatInput");
+  var q=input.value.trim();
+  if(!q){addMsg("Please type a question first — for example, ask about senior citizen health cover or booking a free audit.","bot");return;}
+  input.value="";ask(q);
+});
+addMsg("Hello, this is the InsurEdge assistant (demo preview). Ask me about cover, claims, portability, cyber insurance, or booking your free 30 minute Insurance Audit.","bot");
+
+/* ---------- faq ---------- */
+var FAQS=[
+ ["What is the 30 minute Insurance Audit?","An independent review of your existing general, health or life portfolio. We read your current policies, flag gaps and overlaps, check renewal and continuity risks, and give you clear next steps. It is free and carries no obligation to buy anything."],
+ ["My parents are above 60. Can they still get health cover?","In many cases yes, and continuity matters more than anything at that age. Senior citizen cover needs attention to waiting periods, room rent limits, co pay clauses and claim support. Bring their existing policy, if any, to a free audit and we will assess the options honestly."],
+ ["Can I move my health policy to another insurer?","Yes, through portability, which can carry credit for waiting periods already served. The request has to be timed well before renewal and the paperwork has to be complete, which is where most porting attempts fail. We handle that sequencing with you."],
+ ["Does my business really need cyber insurance?","If you take digital payments, store customer data, or would stop earning if your systems went down, cyber exposure is real. Cyber cover addresses breach costs, ransomware and interruption. The audit includes a business continuity check so you can judge the risk with numbers, not fear."],
+ ["How is the premium decided?","Age, medical history, sum insured, family size and plan features all feed into it, which is why we do not quote premiums without seeing your case. The estimator on this page suggests an illustrative cover range; the free audit produces a real figure for your situation."],
+ ["What happens when I need to make a claim?","Call us first on +91 88663 64536. Founder Deepak Oberai's 20+ years inside general insurance, including as Assistant Vice President at SBI General Insurance, means your claim is prepared the way insurers assess it, with the right papers in the right order."],
+ ["Where is InsurEdge located?","Office no. 313–321, Neptune Edge, Neptune Campus, Dr. Sara bhai Marg, Vadiwadi, Vadodara 390023. Some listings also show Fortune Aroma, Bhayli, so please confirm on call which office to visit. We advise clients across Vadiwadi, Bhayli, Alkapuri, Gotri and Manjalpur."]
+];
+var faqList=document.getElementById("faqList");
+FAQS.forEach(function(f){
+  var item=document.createElement("div");item.className="faq-item";
+  var q=document.createElement("button");q.type="button";q.className="faq-q";q.textContent=f[0];q.setAttribute("aria-expanded","false");
+  var a=document.createElement("div");a.className="faq-a";a.textContent=f[1];
+  q.addEventListener("click",function(){
+    var open=item.classList.contains("open");
+    Array.prototype.forEach.call(faqList.children,function(c){c.classList.remove("open");c.querySelector(".faq-q").setAttribute("aria-expanded","false");});
+    if(!open){item.classList.add("open");q.setAttribute("aria-expanded","true");}
+  });
+  item.appendChild(q);item.appendChild(a);faqList.appendChild(item);
+});
+
+/* ---------- reveal ---------- */
+if("IntersectionObserver" in window){
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target);}});
+  },{threshold:.12});
+  document.querySelectorAll(".reveal").forEach(function(el){io.observe(el);});
+}else{
+  document.querySelectorAll(".reveal").forEach(function(el){el.classList.add("in");});
+}
+</script>
+</body>
+</html>
